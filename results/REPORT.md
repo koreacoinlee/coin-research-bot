@@ -12,78 +12,77 @@
 
 | ID | 전진 기간 | 상승장 참여 | 실제 수익 | 실제 거래 | 보유 대비 | 최대 낙폭 | 튼튼함 | 통과 |
 |---|---|---|---|---|---|---|---|---|
-| `20fa805145` | ⬜ 59일 | ⬜ +11% 중 0% | ⬜ -3.5% | ✅ 10회 | ✅ +46.8%p | ✅ -6% | ✅ 통과 | 4/7 |
-| `cdcac84052` | ⬜ 58일 | ⬜ +11% 중 0% | ⬜ -4.8% | ✅ 18회 | ✅ +44.4%p | ✅ -7% | ✅ 통과 | 4/7 |
-| `7ba6000391` | ⬜ 58일 | ⬜ +11% 중 0% | ⬜ -1.6% | ✅ 11회 | ✅ +47.4%p | ✅ -7% | ✅ 통과 | 4/7 |
-| `cba03c6a1a` | ⬜ 58일 | ⬜ +11% 중 0% | ⬜ -4.8% | ✅ 12회 | ✅ +44.1%p | ✅ -9% | ✅ 통과 | 4/7 |
-| `fd1c453679` | ⬜ 57일 | ⬜ +11% 중 0% | ⬜ -6.6% | ✅ 14회 | ✅ +41.7%p | ✅ -9% | ✅ 통과 | 4/7 |
-| `08a39b7267` | ⬜ 57일 | ⬜ +11% 중 0% | ⬜ -6.9% | ✅ 10회 | ✅ +41.4%p | ✅ -11% | ✅ 통과 | 4/7 |
-| `d7fb6c9904` | ⬜ 56일 | ⬜ +11% 중 0% | ⬜ -6.4% | ✅ 14회 | ✅ +42.4%p | ✅ -9% | ✅ 통과 | 4/7 |
-| `f7e00c6fe8` | ⬜ 59일 | ⬜ +11% 중 0% | ⬜ +0.0% | ⬜ 0회 | ✅ +50.2%p | ✅ 0% | ✅ 통과 | 3/7 |
+| `20fa805145` | ⬜ 60일 | ⬜ +11% 중 0% | ⬜ -3.5% | ✅ 10회 | ✅ +45.2%p | ✅ -6% | ✅ 통과 | 4/7 |
+| `cdcac84052` | ⬜ 58일 | ⬜ +11% 중 0% | ⬜ -4.8% | ✅ 18회 | ✅ +42.8%p | ✅ -7% | ✅ 통과 | 4/7 |
+| `7ba6000391` | ⬜ 58일 | ⬜ +11% 중 0% | ⬜ -1.6% | ✅ 11회 | ✅ +45.7%p | ✅ -7% | ✅ 통과 | 4/7 |
+| `cba03c6a1a` | ⬜ 58일 | ⬜ +11% 중 0% | ⬜ -4.8% | ✅ 12회 | ✅ +42.5%p | ✅ -9% | ✅ 통과 | 4/7 |
+| `fd1c453679` | ⬜ 57일 | ⬜ +11% 중 0% | ⬜ -6.6% | ✅ 14회 | ✅ +40.1%p | ✅ -9% | ✅ 통과 | 4/7 |
+| `08a39b7267` | ⬜ 57일 | ⬜ +11% 중 0% | ⬜ -6.9% | ✅ 10회 | ✅ +39.7%p | ✅ -11% | ✅ 통과 | 4/7 |
+| `d7fb6c9904` | ⬜ 56일 | ⬜ +11% 중 0% | ⬜ -6.4% | ✅ 14회 | ✅ +40.8%p | ✅ -9% | ✅ 통과 | 4/7 |
+| `4ca2bafdac` | ⬜ 40일 | ⬜ +11% 중 0% | ⬜ -1.9% | ✅ 10회 | ✅ +40.4%p | ✅ -6% | ✅ 통과 | 4/7 |
 
 ## 📡 지금 보유 신호
 
 전당 전략 45개 중 현재 코인을 들고 있는 전략: **없음 (모든 전략 관망 중)**
 
 ## 오늘
-- 데이터: KRW-BTC, KRW-ETH, KRW-XRP, KRW-SOL · 4h · 마지막 봉 2026-12-05 12:00 UTC
-- 579세대 진화, 전략 34,210개 평가
-- 554세대 진화, 전략 64,287개 평가
-- 튼튼함 심사: 6개 시도 → 3개 통과 (탈락 사유: 코인일관성 3, 이웃파라미터 2)
-- 새로 명예의 전당 입성: 3개 (오늘 누적 3/3, 검증 구간 B&H 샤프 0.63)
-- 퇴출: 5d185e4781, 39a4969dcd, 740a0c14bd
+- 데이터: KRW-BTC, KRW-ETH, KRW-XRP, KRW-SOL · 4h · 마지막 봉 2026-12-05 20:00 UTC
+- 882세대 진화, 전략 47,019개 평가
+- 785세대 진화, 전략 90,261개 평가
+- 튼튼함 심사: 0개 시도 → 0개 통과
+- 새로 명예의 전당 입성: 0개 (오늘 누적 3/3, 검증 구간 B&H 샤프 0.64)
 
 ## 명예의 전당
 
 | # | ID | 발견일 | 학습 샤프 | 검증 샤프 | 시험 샤프 | 시험 CAGR | 시험 MDD | 전진 수익 / 같은 기간 보유 | 지금 | 전략 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | `f7e00c6fe8` | 2026-10-08 | 1.95 | 1.86 | 0.75 | +9.5% | -22.0% | 관망 +0.0% / 보유 -50.2% (59일) | 관망 | 진입: donchian_break(n=71) AND price_above_ma(n=197, kind=sma) | 청산: price_below_ma(n=22, kind=ema) | 손절 19.1% / 익절 27.3% / 트레일링 24.5% |
-| 2 | `7ba6000391` | 2026-10-09 | 1.85 | 2.19 | 0.37 | +6.1% | -15.9% | -1.6% / 보유 -49.0% (58일) | 관망 | 진입: donchian_break(n=26) | 청산: price_below_ma(n=15, kind=sma) OR ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.1% / 트레일링 21.4% |
-| 3 | `f00b4a37e3` | 2026-10-08 | 2.10 | 1.52 | 0.42 | +5.1% | -29.2% | 관망 +0.0% / 보유 -50.2% (59일) | 관망 | 진입: donchian_break(n=66) AND price_above_ma(n=197, kind=sma) AND volume_spike(n=44, mult=1.334) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.3% |
-| 4 | `3e0a3dbb31` | 2026-10-11 | 2.13 | 2.02 | 0.11 | -0.4% | -16.1% | -4.6% / 보유 -48.8% (56일) | 관망 | 진입: volume_spike(n=26, mult=3.63) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 30.7% |
-| 5 | `ae82267119` | 2026-10-09 | 1.95 | 1.66 | 0.35 | +4.2% | -17.9% | 관망 +0.0% / 보유 -48.3% (58일) | 관망 | 진입: price_above_ma(n=169, kind=ema) AND volume_spike(n=35, mult=3.62) | 청산: price_below_ma(n=56, kind=sma) | 익절 38.6% |
-| 6 | `cba03c6a1a` | 2026-10-09 | 1.75 | 2.22 | 0.19 | +2.2% | -19.4% | -4.8% / 보유 -49.0% (58일) | 관망 | 진입: macd_pos(f=16, s=21, sig=7) AND volume_spike(n=32, mult=3.51) | 청산: ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.3% |
-| 7 | `1af4ac08b4` 🆕 | 2026-12-06 | 2.36 | 1.56 | -0.10 | -6.1% | -27.0% | - | - | 진입: volume_spike(n=10, mult=2.004) AND ma_cross_up(fast=32, slow=96, kind=ema) AND macd_pos(f=6, s=46, sig=18) | 청산: bars_held(n=45) OR ma_cross_down(fast=27, slow=92, kind=ema) OR ma_cross_down(fast=11, slow=95, kind=ema) | 손절 24.1% / 익절 21.6% / 트레일링 27.6% |
-| 8 | `20fa805145` | 2026-10-08 | 1.90 | 1.73 | 0.28 | +3.6% | -18.9% | -3.5% / 보유 -50.2% (59일) | 관망 | 진입: macd_pos(f=16, s=21, sig=7) AND volume_spike(n=37, mult=3.51) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.3% |
-| 9 | `5ade91c3ae` | 2026-10-13 | 1.69 | 1.71 | 0.64 | +9.2% | -10.9% | 관망 +0.0% / 보유 -48.0% (54일) | 관망 | 진입: volume_spike(n=34, mult=3.53) AND donchian_break(n=83) | 청산: price_below_ma(n=139, kind=ema) OR donchian_low_break(n=18) | 손절 9.5% / 익절 32.2% |
-| 10 | `6f3685817a` | 2026-10-10 | 1.88 | 1.34 | 0.11 | -0.6% | -16.9% | 관망 +0.0% / 보유 -48.7% (56일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) AND ma_cross_up(fast=13, slow=154, kind=sma) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 30.7% |
-| 11 | `cdcac84052` | 2026-10-09 | 1.82 | 1.76 | 0.13 | +3.5% | -21.9% | -4.8% / 보유 -49.3% (58일) | 관망 | 진입: price_above_ma(n=26, kind=ema) AND volume_spike(n=28, mult=2.52) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=99, kind=sma) | 손절 14.3% / 익절 27.3% / 트레일링 21.4% |
-| 12 | `114ad67d25` | 2026-10-11 | 2.06 | 1.58 | -0.02 | -3.3% | -27.4% | -5.1% / 보유 -48.8% (56일) | 관망 | 진입: volume_spike(n=20, mult=3.069) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=142, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 손절 20.4% / 익절 29.1% |
-| 13 | `2439726ead` | 2026-10-08 | 1.73 | 1.84 | -0.12 | -5.7% | -23.7% | -5.9% / 보유 -50.0% (59일) | 관망 | 진입: donchian_break(n=12) AND volume_spike(n=24, mult=2.89) | 청산: price_below_ma(n=116, kind=sma) |
-| 14 | `4ca2bafdac` | 2026-10-27 | 1.56 | 2.36 | 0.32 | +3.7% | -17.4% | -4.0% / 보유 -44.1% (40일) | 관망 | 진입: donchian_break(n=86) OR drawdown_from_high(n=21, th=0.19) | 청산: donchian_low_break(n=27) OR price_below_ma(n=30, kind=ema) | 익절 6.2% |
-| 15 | `4f7cd897f0` | 2026-10-10 | 2.22 | 1.36 | -0.03 | -1.7% | -23.9% | -5.5% / 보유 -48.7% (56일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 손절 20.4% / 익절 29.1% |
-| 16 | `f299ac1fca` | 2026-12-05 | 2.04 | 1.46 | -0.54 | -6.9% | -15.1% | 관망 +0.0% / 보유 -12.4% (1일) | 관망 | 진입: volume_spike(n=32, mult=3.479) AND donchian_break(n=27) | 청산: ma_cross_down(fast=4, slow=136, kind=sma) OR ma_cross_down(fast=48, slow=182, kind=sma) | 익절 40.2% / 트레일링 22.6% |
-| 17 | `88b03c3bd9` | 2026-10-09 | 1.83 | 1.28 | -0.36 | -2.9% | -23.4% | -1.2% / 보유 -49.0% (58일) | 관망 | 진입: low_volatility(n=43, q=0.24) AND donchian_break(n=16) | 청산: price_below_ma(n=39, kind=ema) | 손절 12.0% / 익절 27.3% |
-| 18 | `6335aeebf2` | 2026-10-10 | 1.98 | 1.56 | -0.09 | -3.6% | -23.9% | -5.5% / 보유 -48.7% (56일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) |
-| 19 | `b12dd3fbc7` | 2026-10-09 | 1.74 | 1.49 | 0.19 | -0.8% | -30.1% | -2.9% / 보유 -49.3% (58일) | 관망 | 진입: donchian_break(n=52) | 청산: price_below_ma(n=42, kind=sma) OR donchian_low_break(n=53) | 익절 33.6% |
-| 20 | `d7fb6c9904` | 2026-10-11 | 1.96 | 1.66 | -0.23 | -8.0% | -25.6% | -6.4% / 보유 -48.8% (56일) | 관망 | 진입: volume_spike(n=15, mult=2.369) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 41.1% |
-| 21 | `fd1c453679` | 2026-10-10 | 2.00 | 1.66 | 0.09 | -0.3% | -23.3% | -6.6% / 보유 -48.3% (57일) | 관망 | 진입: volume_spike(n=20, mult=1.54) AND volume_spike(n=15, mult=2.715) AND price_above_ma(n=16, kind=sma) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=78, kind=sma) | 익절 27.3% |
-| 22 | `030e70f004` | 2026-10-10 | 1.92 | 1.29 | -0.57 | -10.3% | -20.9% | -4.2% / 보유 -48.7% (56일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=47, slow=239, kind=sma) OR donchian_low_break(n=46) | 익절 29.1% |
-| 23 | `c7218973fe` | 2026-12-05 | 1.86 | 1.40 | 0.66 | +10.1% | -13.0% | 관망 +0.0% / 보유 -12.4% (1일) | 관망 | 진입: volume_spike(n=32, mult=3.479) AND donchian_break(n=27) AND low_volatility(n=40, q=0.57) | 청산: ma_cross_down(fast=4, slow=136, kind=sma) | 손절 9.5% / 익절 40.2% / 트레일링 22.6% |
-| 24 | `84fcd77045` | 2026-10-12 | 1.43 | 1.68 | 0.20 | +1.8% | -12.2% | -3.9% / 보유 -48.9% (55일) | 관망 | 진입: volume_spike(n=15, mult=3.069) AND momentum_pos(n=17, th=0.01) AND volume_spike(n=10, mult=2.61) | 청산: bars_held(n=12) OR ma_cross_down(fast=6, slow=109, kind=sma) | 손절 28.0% / 익절 29.1% / 트레일링 28.7% |
-| 25 | `ed518e2f80` | 2026-10-11 | 2.02 | 1.28 | -0.12 | -5.4% | -22.1% | -5.8% / 보유 -48.8% (56일) | 관망 | 진입: volume_spike(n=12, mult=3.069) AND momentum_pos(n=17, th=0.01) | 청산: ma_cross_down(fast=5, slow=108, kind=sma) OR price_below_ma(n=135, kind=ema) | 손절 20.4% / 익절 29.1% |
-| 26 | `fe1694ce75` 🆕 | 2026-12-06 | 1.44 | 1.67 | 0.10 | +0.4% | -23.5% | - | - | 진입: volume_spike(n=58, mult=2.14) AND momentum_pos(n=70, th=0.061) AND macd_pos(f=20, s=36, sig=8) | 청산: bars_held(n=20) |
-| 27 | `08a39b7267` | 2026-10-10 | 1.93 | 1.42 | -0.33 | -7.5% | -21.2% | -6.9% / 보유 -48.3% (57일) | 관망 | 진입: macd_pos(f=14, s=21, sig=7) AND volume_spike(n=29, mult=3.51) | 청산: price_below_ma(n=51, kind=sma) | 익절 60.8% |
-| 28 | `fb64f4b71c` | 2026-12-02 | 1.66 | 1.45 | -0.16 | -5.9% | -29.1% | 관망 +0.0% / 보유 -24.9% (4일) | 관망 | 진입: ma_cross_up(fast=44, slow=191, kind=sma) AND macd_pos(f=13, s=23, sig=12) | 청산: donchian_low_break(n=32) OR donchian_low_break(n=14) | 익절 40.1% |
-| 29 | `dbcccb309a` | 2026-12-05 | 1.92 | 1.15 | -0.14 | -5.9% | -28.2% | 관망 +0.0% / 보유 -12.4% (1일) | 관망 | 진입: low_volatility(n=23, q=0.67) AND ma_cross_up(fast=36, slow=140, kind=ema) AND price_above_ma(n=50, kind=sma) | 청산: price_below_ma(n=57, kind=ema) | 익절 44.4% |
-| 30 | `64a7ace208` | 2026-12-04 | 1.54 | 1.53 | -0.45 | -8.1% | -20.5% | 관망 +0.0% / 보유 -19.7% (2일) | 관망 | 진입: donchian_break(n=13) AND volume_spike(n=48, mult=3.72) AND ma_cross_up(fast=30, slow=164, kind=sma) | 청산: donchian_low_break(n=43) | 익절 47.0% |
-| 31 | `75d3042712` | 2026-11-29 | 1.79 | 1.22 | -0.12 | -3.5% | -23.4% | -2.7% / 보유 -23.4% (7일) | 관망 | 진입: volume_spike(n=18, mult=2.992) AND low_volatility(n=23, q=0.58) | 청산: price_below_ma(n=62, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 30.2% |
-| 32 | `39501adda5` | 2026-12-02 | 1.51 | 1.47 | -0.46 | -9.0% | -21.8% | 관망 +0.0% / 보유 -24.9% (4일) | 관망 | 진입: volume_spike(n=17, mult=3.445) AND macd_pos(f=16, s=85, sig=10) AND momentum_pos(n=12, th=0.027) | 청산: rsi_above(n=24, th=84) OR ma_cross_down(fast=28, slow=229, kind=sma) | 익절 31.6% |
-| 33 | `1a5f27d818` | 2026-11-29 | 1.54 | 1.43 | 0.80 | +10.9% | -14.1% | 관망 +0.0% / 보유 -23.4% (7일) | 관망 | 진입: donchian_break(n=60) AND volume_spike(n=47, mult=3.76) | 청산: price_below_ma(n=132, kind=ema) | 손절 4.2% / 익절 37.4% / 트레일링 19.8% |
-| 34 | `64b2272667` | 2026-11-30 | 1.70 | 1.26 | 0.16 | +1.3% | -23.6% | 관망 +0.0% / 보유 -24.3% (6일) | 관망 | 진입: macd_pos(f=5, s=60, sig=7) AND volume_spike(n=47, mult=2.733) AND volume_spike(n=18, mult=2.61) | 청산: donchian_low_break(n=9) | 익절 17.5% |
-| 35 | `079110d0f5` | 2026-12-01 | 1.39 | 1.48 | -0.47 | -15.8% | -32.7% | -0.7% / 보유 -22.0% (5일) | 관망 | 진입: macd_pos(f=10, s=30, sig=8) AND volume_spike(n=10, mult=1.83) | 청산: donchian_low_break(n=7) | 손절 13.8% / 익절 40.6% |
-| 36 | `8c7efc72fc` | 2026-11-30 | 1.64 | 1.10 | 0.03 | -1.0% | -23.7% | 관망 +0.0% / 보유 -24.3% (6일) | 관망 | 진입: macd_pos(f=5, s=67, sig=7) AND volume_spike(n=58, mult=2.513) AND low_volatility(n=17, q=0.68) | 청산: price_below_ma(n=56, kind=sma) | 익절 17.5% |
-| 37 | `c6c489d1c0` | 2026-12-04 | 1.38 | 1.29 | 0.34 | +6.0% | -20.0% | 관망 +0.0% / 보유 -19.7% (2일) | 관망 | 진입: low_volatility(n=48, q=0.27) AND ma_cross_up(fast=7, slow=97, kind=ema) AND price_above_ma(n=142, kind=sma) | 청산: price_below_ma(n=127, kind=ema) | 익절 36.3% |
-| 38 | `cc2928c6fa` | 2026-11-30 | 1.58 | 1.07 | -0.49 | -7.2% | -22.7% | 관망 +0.0% / 보유 -24.3% (6일) | 관망 | 진입: macd_pos(f=5, s=68, sig=7) AND volume_spike(n=59, mult=2.513) AND volume_spike(n=19, mult=2.747) | 청산: price_below_ma(n=56, kind=sma) OR rsi_above(n=9, th=80) | 익절 17.5% |
-| 39 | `a17efc364e` 🆕 | 2026-12-06 | 1.43 | 1.19 | -0.09 | -4.7% | -19.5% | - | - | 진입: volume_spike(n=10, mult=2.004) AND price_above_ma(n=174, kind=sma) AND macd_pos(f=6, s=44, sig=19) | 청산: bars_held(n=45) OR bars_held(n=17) | 손절 24.2% / 익절 21.6% / 트레일링 27.6% |
-| 40 | `bda2fb91cb` | 2026-12-02 | 1.25 | 1.30 | -0.28 | -11.5% | -31.5% | 관망 +0.0% / 보유 -24.9% (4일) | 관망 | 진입: volume_spike(n=23, mult=3.18) AND macd_pos(f=5, s=23, sig=5) | 청산: bars_held(n=38) | 익절 32.3% / 트레일링 23.6% |
-| 41 | `351f04fb79` | 2026-12-04 | 1.36 | 1.09 | -0.29 | -8.2% | -26.1% | 관망 +0.0% / 보유 -19.7% (2일) | 관망 | 진입: price_above_ma(n=139, kind=ema) AND donchian_break(n=37) | 청산: ma_cross_down(fast=42, slow=128, kind=ema) | 트레일링 8.9% |
-| 42 | `007ab9af27` | 2026-11-27 | 1.62 | 1.39 | -0.35 | -7.2% | -25.9% | 관망 +0.0% / 보유 -25.9% (8일) | 관망 | 진입: low_volatility(n=13, q=0.6) AND donchian_break(n=27) | 청산: price_below_ma(n=26, kind=ema) |
-| 43 | `20158f4a24` | 2026-11-25 | 1.80 | 1.26 | 0.22 | +2.9% | -23.7% | 관망 +0.0% / 보유 -23.5% (11일) | 관망 | 진입: ma_cross_up(fast=38, slow=104, kind=ema) AND macd_pos(f=12, s=23, sig=10) AND rsi_below(n=2, th=40) | 청산: price_below_ma(n=56, kind=sma) OR rsi_above(n=11, th=88) OR bars_held(n=56) | 익절 27.1% |
-| 44 | `2a3b6ffe45` | 2026-11-28 | 1.64 | 1.40 | 0.04 | +0.6% | -16.0% | 관망 +0.0% / 보유 -24.0% (8일) | 관망 | 진입: volume_spike(n=36, mult=3.5) AND macd_pos(f=19, s=57, sig=7) AND ma_cross_up(fast=15, slow=126, kind=sma) | 청산: price_below_ma(n=49, kind=ema) | 손절 8.8% / 트레일링 13.2% |
-| 45 | `a9ef9ad230` | 2026-11-27 | 1.42 | 1.50 | 0.50 | +6.0% | -17.7% | 관망 +0.0% / 보유 -24.3% (9일) | 관망 | 진입: momentum_pos(n=105, th=0.017) AND macd_pos(f=9, s=56, sig=9) AND volume_spike(n=14, mult=1.46) | 청산: bars_held(n=13) | 익절 39.7% |
+| 1 | `f7e00c6fe8` | 2026-10-08 | 1.95 | 1.86 | 0.75 | +9.5% | -22.0% | 관망 +0.0% / 보유 -48.6% (60일) | 관망 | 진입: donchian_break(n=71) AND price_above_ma(n=197, kind=sma) | 청산: price_below_ma(n=22, kind=ema) | 손절 19.1% / 익절 27.3% / 트레일링 24.5% |
+| 2 | `7ba6000391` | 2026-10-09 | 1.85 | 2.19 | 0.37 | +6.0% | -15.9% | -1.6% / 보유 -47.3% (58일) | 관망 | 진입: donchian_break(n=26) | 청산: price_below_ma(n=15, kind=sma) OR ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.1% / 트레일링 21.4% |
+| 3 | `f00b4a37e3` | 2026-10-08 | 2.11 | 1.52 | 0.42 | +5.2% | -29.2% | 관망 +0.0% / 보유 -48.6% (60일) | 관망 | 진입: donchian_break(n=66) AND price_above_ma(n=197, kind=sma) AND volume_spike(n=44, mult=1.334) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.3% |
+| 4 | `3e0a3dbb31` | 2026-10-11 | 2.13 | 2.02 | 0.11 | -0.4% | -16.1% | -4.6% / 보유 -47.2% (56일) | 관망 | 진입: volume_spike(n=26, mult=3.63) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 30.7% |
+| 5 | `ae82267119` | 2026-10-09 | 1.95 | 1.65 | 0.35 | +4.3% | -17.9% | 관망 +0.0% / 보유 -46.7% (58일) | 관망 | 진입: price_above_ma(n=169, kind=ema) AND volume_spike(n=35, mult=3.62) | 청산: price_below_ma(n=56, kind=sma) | 익절 38.6% |
+| 6 | `cba03c6a1a` | 2026-10-09 | 1.75 | 2.21 | 0.19 | +2.2% | -19.4% | -4.8% / 보유 -47.3% (58일) | 관망 | 진입: macd_pos(f=16, s=21, sig=7) AND volume_spike(n=32, mult=3.51) | 청산: ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.3% |
+| 7 | `1af4ac08b4` | 2026-12-06 | 2.34 | 1.54 | -0.10 | -6.1% | -27.0% | 관망 +0.0% / 보유 +3.2% (0일) | 관망 | 진입: volume_spike(n=10, mult=2.004) AND ma_cross_up(fast=32, slow=96, kind=ema) AND macd_pos(f=6, s=46, sig=18) | 청산: bars_held(n=45) OR ma_cross_down(fast=27, slow=92, kind=ema) OR ma_cross_down(fast=11, slow=95, kind=ema) | 손절 24.1% / 익절 21.6% / 트레일링 27.6% |
+| 8 | `20fa805145` | 2026-10-08 | 1.83 | 1.71 | 0.28 | +3.6% | -18.9% | -3.5% / 보유 -48.6% (60일) | 관망 | 진입: macd_pos(f=16, s=21, sig=7) AND volume_spike(n=37, mult=3.51) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=102, kind=sma) | 익절 27.3% |
+| 9 | `5ade91c3ae` | 2026-10-13 | 1.69 | 1.73 | 0.64 | +9.2% | -10.8% | 관망 +0.0% / 보유 -46.4% (54일) | 관망 | 진입: volume_spike(n=34, mult=3.53) AND donchian_break(n=83) | 청산: price_below_ma(n=139, kind=ema) OR donchian_low_break(n=18) | 손절 9.5% / 익절 32.2% |
+| 10 | `4ca2bafdac` | 2026-10-27 | 1.56 | 2.34 | 0.42 | +5.4% | -17.4% | -1.9% / 보유 -42.3% (40일) | 관망 | 진입: donchian_break(n=86) OR drawdown_from_high(n=21, th=0.19) | 청산: donchian_low_break(n=27) OR price_below_ma(n=30, kind=ema) | 익절 6.2% |
+| 11 | `6f3685817a` | 2026-10-10 | 1.88 | 1.35 | 0.11 | -0.6% | -16.9% | 관망 +0.0% / 보유 -47.0% (56일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) AND ma_cross_up(fast=13, slow=154, kind=sma) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 30.7% |
+| 12 | `114ad67d25` | 2026-10-11 | 2.07 | 1.59 | -0.02 | -3.3% | -27.4% | -5.1% / 보유 -47.2% (56일) | 관망 | 진입: volume_spike(n=20, mult=3.069) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=142, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 손절 20.4% / 익절 29.1% |
+| 13 | `cdcac84052` | 2026-10-09 | 1.83 | 1.75 | 0.13 | +3.5% | -21.9% | -4.8% / 보유 -47.6% (58일) | 관망 | 진입: price_above_ma(n=26, kind=ema) AND volume_spike(n=28, mult=2.52) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=99, kind=sma) | 손절 14.3% / 익절 27.3% / 트레일링 21.4% |
+| 14 | `2439726ead` | 2026-10-08 | 1.73 | 1.85 | -0.11 | -5.7% | -23.7% | -5.9% / 보유 -48.4% (59일) | 관망 | 진입: donchian_break(n=12) AND volume_spike(n=24, mult=2.89) | 청산: price_below_ma(n=116, kind=sma) |
+| 15 | `f299ac1fca` | 2026-12-05 | 2.04 | 1.46 | -0.55 | -7.0% | -15.1% | 관망 +0.0% / 보유 -9.6% (1일) | 관망 | 진입: volume_spike(n=32, mult=3.479) AND donchian_break(n=27) | 청산: ma_cross_down(fast=4, slow=136, kind=sma) OR ma_cross_down(fast=48, slow=182, kind=sma) | 익절 40.2% / 트레일링 22.6% |
+| 16 | `4f7cd897f0` | 2026-10-10 | 2.22 | 1.35 | -0.03 | -1.7% | -23.9% | -5.5% / 보유 -47.0% (57일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 손절 20.4% / 익절 29.1% |
+| 17 | `88b03c3bd9` | 2026-10-09 | 1.83 | 1.28 | -0.36 | -2.9% | -23.4% | -1.2% / 보유 -47.3% (58일) | 관망 | 진입: low_volatility(n=43, q=0.24) AND donchian_break(n=16) | 청산: price_below_ma(n=39, kind=ema) | 손절 12.0% / 익절 27.3% |
+| 18 | `6335aeebf2` | 2026-10-10 | 1.99 | 1.56 | -0.09 | -3.5% | -23.9% | -5.5% / 보유 -47.0% (56일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) |
+| 19 | `d7fb6c9904` | 2026-10-11 | 1.96 | 1.66 | -0.23 | -8.0% | -25.6% | -6.4% / 보유 -47.2% (56일) | 관망 | 진입: volume_spike(n=15, mult=2.369) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 41.1% |
+| 20 | `b12dd3fbc7` | 2026-10-09 | 1.74 | 1.47 | 0.19 | -0.7% | -30.1% | -2.9% / 보유 -47.6% (58일) | 관망 | 진입: donchian_break(n=52) | 청산: price_below_ma(n=42, kind=sma) OR donchian_low_break(n=53) | 익절 33.6% |
+| 21 | `fd1c453679` | 2026-10-10 | 2.00 | 1.66 | 0.09 | -0.3% | -23.3% | -6.6% / 보유 -46.7% (57일) | 관망 | 진입: volume_spike(n=20, mult=1.54) AND volume_spike(n=15, mult=2.715) AND price_above_ma(n=16, kind=sma) | 청산: price_below_ma(n=55, kind=sma) OR ma_cross_down(fast=8, slow=78, kind=sma) | 익절 27.3% |
+| 22 | `c7218973fe` | 2026-12-05 | 1.86 | 1.40 | 0.66 | +10.1% | -13.0% | 관망 +0.0% / 보유 -9.6% (1일) | 관망 | 진입: volume_spike(n=32, mult=3.479) AND donchian_break(n=27) AND low_volatility(n=40, q=0.57) | 청산: ma_cross_down(fast=4, slow=136, kind=sma) | 손절 9.5% / 익절 40.2% / 트레일링 22.6% |
+| 23 | `030e70f004` | 2026-10-10 | 1.93 | 1.27 | -0.57 | -10.3% | -20.9% | -4.2% / 보유 -47.0% (56일) | 관망 | 진입: volume_spike(n=15, mult=3.025) AND momentum_pos(n=17, th=0.01) | 청산: price_below_ma(n=57, kind=sma) OR ma_cross_down(fast=47, slow=239, kind=sma) OR donchian_low_break(n=46) | 익절 29.1% |
+| 24 | `84fcd77045` | 2026-10-12 | 1.43 | 1.68 | 0.20 | +1.8% | -12.2% | -3.9% / 보유 -47.3% (55일) | 관망 | 진입: volume_spike(n=15, mult=3.069) AND momentum_pos(n=17, th=0.01) AND volume_spike(n=10, mult=2.61) | 청산: bars_held(n=12) OR ma_cross_down(fast=6, slow=109, kind=sma) | 손절 28.0% / 익절 29.1% / 트레일링 28.7% |
+| 25 | `ed518e2f80` | 2026-10-11 | 2.02 | 1.26 | -0.12 | -5.4% | -22.1% | -5.8% / 보유 -47.2% (56일) | 관망 | 진입: volume_spike(n=12, mult=3.069) AND momentum_pos(n=17, th=0.01) | 청산: ma_cross_down(fast=5, slow=108, kind=sma) OR price_below_ma(n=135, kind=ema) | 손절 20.4% / 익절 29.1% |
+| 26 | `fb64f4b71c` | 2026-12-02 | 1.67 | 1.46 | -0.16 | -5.9% | -29.1% | 관망 +0.0% / 보유 -22.5% (4일) | 관망 | 진입: ma_cross_up(fast=44, slow=191, kind=sma) AND macd_pos(f=13, s=23, sig=12) | 청산: donchian_low_break(n=32) OR donchian_low_break(n=14) | 익절 40.1% |
+| 27 | `fe1694ce75` | 2026-12-06 | 1.45 | 1.67 | 0.10 | +0.4% | -23.5% | 관망 +0.0% / 보유 +3.2% (0일) | 관망 | 진입: volume_spike(n=58, mult=2.14) AND momentum_pos(n=70, th=0.061) AND macd_pos(f=20, s=36, sig=8) | 청산: bars_held(n=20) |
+| 28 | `08a39b7267` | 2026-10-10 | 1.93 | 1.43 | -0.33 | -7.4% | -21.2% | -6.9% / 보유 -46.7% (57일) | 관망 | 진입: macd_pos(f=14, s=21, sig=7) AND volume_spike(n=29, mult=3.51) | 청산: price_below_ma(n=51, kind=sma) | 익절 60.8% |
+| 29 | `64a7ace208` | 2026-12-04 | 1.54 | 1.52 | -0.46 | -8.1% | -20.4% | 관망 +0.0% / 보유 -17.1% (2일) | 관망 | 진입: donchian_break(n=13) AND volume_spike(n=48, mult=3.72) AND ma_cross_up(fast=30, slow=164, kind=sma) | 청산: donchian_low_break(n=43) | 익절 47.0% |
+| 30 | `dbcccb309a` | 2026-12-05 | 1.91 | 1.11 | -0.14 | -5.9% | -28.2% | 관망 +0.0% / 보유 -9.6% (1일) | 관망 | 진입: low_volatility(n=23, q=0.67) AND ma_cross_up(fast=36, slow=140, kind=ema) AND price_above_ma(n=50, kind=sma) | 청산: price_below_ma(n=57, kind=ema) | 익절 44.4% |
+| 31 | `39501adda5` | 2026-12-02 | 1.51 | 1.48 | -0.46 | -9.0% | -21.8% | 관망 +0.0% / 보유 -22.5% (4일) | 관망 | 진입: volume_spike(n=17, mult=3.445) AND macd_pos(f=16, s=85, sig=10) AND momentum_pos(n=12, th=0.027) | 청산: rsi_above(n=24, th=84) OR ma_cross_down(fast=28, slow=229, kind=sma) | 익절 31.6% |
+| 32 | `64b2272667` | 2026-11-30 | 1.70 | 1.26 | 0.16 | +1.3% | -23.6% | 관망 +0.0% / 보유 -21.8% (6일) | 관망 | 진입: macd_pos(f=5, s=60, sig=7) AND volume_spike(n=47, mult=2.733) AND volume_spike(n=18, mult=2.61) | 청산: donchian_low_break(n=9) | 익절 17.5% |
+| 33 | `079110d0f5` | 2026-12-01 | 1.37 | 1.48 | -0.45 | -15.2% | -32.7% | -0.7% / 보유 -19.5% (5일) | 관망 | 진입: macd_pos(f=10, s=30, sig=8) AND volume_spike(n=10, mult=1.83) | 청산: donchian_low_break(n=7) | 손절 13.8% / 익절 40.6% |
+| 34 | `8c7efc72fc` | 2026-11-30 | 1.63 | 1.11 | 0.03 | -1.0% | -23.7% | 관망 +0.0% / 보유 -21.8% (6일) | 관망 | 진입: macd_pos(f=5, s=67, sig=7) AND volume_spike(n=58, mult=2.513) AND low_volatility(n=17, q=0.68) | 청산: price_below_ma(n=56, kind=sma) | 익절 17.5% |
+| 35 | `c6c489d1c0` | 2026-12-04 | 1.38 | 1.29 | 0.33 | +5.9% | -20.0% | 관망 +0.0% / 보유 -17.1% (2일) | 관망 | 진입: low_volatility(n=48, q=0.27) AND ma_cross_up(fast=7, slow=97, kind=ema) AND price_above_ma(n=142, kind=sma) | 청산: price_below_ma(n=127, kind=ema) | 익절 36.3% |
+| 36 | `cc2928c6fa` | 2026-11-30 | 1.57 | 1.07 | -0.49 | -7.2% | -22.7% | 관망 +0.0% / 보유 -21.8% (6일) | 관망 | 진입: macd_pos(f=5, s=68, sig=7) AND volume_spike(n=59, mult=2.513) AND volume_spike(n=19, mult=2.747) | 청산: price_below_ma(n=56, kind=sma) OR rsi_above(n=9, th=80) | 익절 17.5% |
+| 37 | `a17efc364e` | 2026-12-06 | 1.43 | 1.19 | -0.09 | -4.7% | -19.5% | 관망 +0.0% / 보유 +3.2% (0일) | 관망 | 진입: volume_spike(n=10, mult=2.004) AND price_above_ma(n=174, kind=sma) AND macd_pos(f=6, s=44, sig=19) | 청산: bars_held(n=45) OR bars_held(n=17) | 손절 24.2% / 익절 21.6% / 트레일링 27.6% |
+| 38 | `bda2fb91cb` | 2026-12-02 | 1.24 | 1.30 | -0.28 | -11.5% | -31.5% | 관망 +0.0% / 보유 -22.5% (4일) | 관망 | 진입: volume_spike(n=23, mult=3.18) AND macd_pos(f=5, s=23, sig=5) | 청산: bars_held(n=38) | 익절 32.3% / 트레일링 23.6% |
+| 39 | `351f04fb79` | 2026-12-04 | 1.36 | 1.09 | -0.30 | -8.2% | -26.1% | 관망 +0.0% / 보유 -17.1% (2일) | 관망 | 진입: price_above_ma(n=139, kind=ema) AND donchian_break(n=37) | 청산: ma_cross_down(fast=42, slow=128, kind=ema) | 트레일링 8.9% |
+| 40 | `007ab9af27` | 2026-11-27 | 1.64 | 1.39 | -0.35 | -7.2% | -25.9% | 관망 +0.0% / 보유 -23.5% (8일) | 관망 | 진입: low_volatility(n=13, q=0.6) AND donchian_break(n=27) | 청산: price_below_ma(n=26, kind=ema) |
+| 41 | `20158f4a24` | 2026-11-25 | 1.79 | 1.27 | 0.21 | +2.7% | -23.7% | 관망 +0.0% / 보유 -21.0% (11일) | 관망 | 진입: ma_cross_up(fast=38, slow=104, kind=ema) AND macd_pos(f=12, s=23, sig=10) AND rsi_below(n=2, th=40) | 청산: price_below_ma(n=56, kind=sma) OR rsi_above(n=11, th=88) OR bars_held(n=56) | 익절 27.1% |
+| 42 | `2a3b6ffe45` | 2026-11-28 | 1.65 | 1.39 | 0.05 | +0.7% | -16.0% | 관망 +0.0% / 보유 -21.5% (8일) | 관망 | 진입: volume_spike(n=36, mult=3.5) AND macd_pos(f=19, s=57, sig=7) AND ma_cross_up(fast=15, slow=126, kind=sma) | 청산: price_below_ma(n=49, kind=ema) | 손절 8.8% / 트레일링 13.2% |
+| 43 | `75d3042712` | 2026-11-29 | 1.79 | 1.23 | -0.12 | -3.5% | -23.4% | -2.7% / 보유 -20.9% (7일) | 관망 | 진입: volume_spike(n=18, mult=2.992) AND low_volatility(n=23, q=0.58) | 청산: price_below_ma(n=62, kind=sma) OR ma_cross_down(fast=5, slow=109, kind=sma) OR price_below_ma(n=135, kind=ema) | 익절 30.2% |
+| 44 | `1a5f27d818` | 2026-11-29 | 1.54 | 1.44 | 0.79 | +10.8% | -14.1% | 관망 +0.0% / 보유 -20.9% (7일) | 관망 | 진입: donchian_break(n=60) AND volume_spike(n=47, mult=3.76) | 청산: price_below_ma(n=132, kind=ema) | 손절 4.2% / 익절 37.4% / 트레일링 19.8% |
+| 45 | `a9ef9ad230` | 2026-11-27 | 1.42 | 1.50 | 0.50 | +6.0% | -17.7% | 관망 +0.0% / 보유 -21.8% (9일) | 관망 | 진입: momentum_pos(n=105, th=0.017) AND macd_pos(f=9, s=56, sig=9) AND volume_spike(n=14, mult=1.46) | 청산: bars_held(n=13) | 익절 39.7% |
 
-비교 기준(단순 보유) 샤프 — 학습 1.00 · 검증 0.63 · 시험 -1.49
+비교 기준(단순 보유) 샤프 — 학습 1.00 · 검증 0.64 · 시험 -1.43
 
 ![top equity](top_equity.png)
 
