@@ -19,7 +19,7 @@ from bot.strategy import BLOCKS, EXIT_BLOCKS, random_strategy
 
 CFG = {
     "interval": "4h", "hof_size": 5, "forward_min_bars": 42, "retire_forward_mdd": -0.35,
-    "graduation": {"min_days": 60, "min_upleg": 0.10, "min_capture": 0.3, "min_trades": 10, "min_excess": 0.0, "max_mdd": -0.20},
+    "graduation": {"min_days": 60, "min_upleg": 0.10, "min_capture": 0.3, "min_trades": 10, "min_episodes": 3, "min_excess": 0.0, "max_mdd": -0.20},
     "robustness": {"neighbors": 2, "neighbor_scale": 0.15, "neighbor_min_excess": 0.25, "cost_mult": 3,
                    "min_coin_share": 0.75, "max_checks": 5},
 }
@@ -133,6 +133,16 @@ def test_forward_metrics_bh_and_upleg():
     assert f["capture"] == 0, "한 번도 안 들어간 전략이 상승장을 번 것으로 나옴"
 
 
+def test_episodes_merge_clustered_trades():
+    H4 = pd.Timedelta(hours=4)
+    base = pd.Timestamp("2026-12-05")
+    burst = [base + i * H4 for i in (0, 2, 3, 5, 6, 9)]          # 이틀 안에 여러 번 들락날락
+    assert H.count_episodes(np.array(burst, dtype="datetime64[ns]"), pd.Timedelta(hours=24)) == 1
+    later = burst + [base + pd.Timedelta(days=10), base + pd.Timedelta(days=30)]
+    assert H.count_episodes(np.array(later, dtype="datetime64[ns]"), pd.Timedelta(hours=24)) == 3
+    assert H.count_episodes(np.array([], dtype="datetime64[ns]"), pd.Timedelta(hours=24)) == 0
+
+
 def test_capture_measures_the_rally():
     # 100→80 하락 후 80→100 반등. 반등 내내 보유한 전략은 상승의 100% 를 벌어야 한다
     t = pd.date_range("2024-01-01", periods=12, freq="4h")
@@ -194,11 +204,13 @@ def test_drawdown_retirement_only_after_maturity():
 # ------------------------------------------------------------ 졸업 / 튼튼함
 
 def test_graduation():
-    ok = {"forward": {"days": 61, "upleg": 0.12, "capture": 0.5, "total": 0.02, "trades": 12, "excess": 0.03, "worst_mdd": -0.15},
+    ok = {"forward": {"days": 61, "upleg": 0.12, "capture": 0.5, "total": 0.02, "trades": 12, "episodes": 3,
+                      "excess": 0.03, "worst_mdd": -0.15},
           "robustness": {"passed": True}}
     assert H.graduation(ok, CFG)["passed"]
     # 이번에 발견한 허점: 상승장은 있었지만 하나도 못 번 전략 (capture 0) / 손실 중인 전략
-    for k, v in (("days", 59), ("upleg", 0.05), ("capture", 0.0), ("total", -0.03), ("trades", 9),
+    # 이번에 발견한 허점 2: 거래 16번이 전부 이틀 사이 한 번의 급락·반등에 몰린 전략 (기회 1번)
+    for k, v in (("days", 59), ("upleg", 0.05), ("capture", 0.0), ("total", -0.03), ("trades", 9), ("episodes", 1),
                  ("excess", -0.01), ("worst_mdd", -0.25)):
         bad = copy.deepcopy(ok)
         bad["forward"][k] = v

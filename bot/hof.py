@@ -18,6 +18,7 @@ def forward_metrics(frames: dict, s: dict, since: str, interval: str) -> dict | 
     """전당 입성 시점(since) 이후 실제로 새로 쌓인 봉에서의 성과."""
     t0 = pd.Timestamp(since)
     per = {}
+    held_times = []                                   # 어느 코인이든 보유 중이던 봉의 시각
     for m, df in frames.items():
         mask = (df["time"] > t0).to_numpy()
         if mask.sum() < 2 or (~mask).sum() < 1:
@@ -37,6 +38,7 @@ def forward_metrics(frames: dict, s: dict, since: str, interval: str) -> dict | 
         got = float(np.prod(1 + rm[i:j]) - 1) if j > i else 0.0
         x["capture"] = got / x["upleg"] if x["upleg"] > 0 else 0.0
         x["holding"] = bool(p[-1])                   # 지금 보유 중인가
+        held_times.append(df["time"].to_numpy()[mask][pm | (rm != 0)])
         per[m] = x
     bars = int(min(((df["time"] > t0).sum()) for df in frames.values()))
     total = float(np.mean([x["total"] for x in per.values()]))
@@ -54,7 +56,17 @@ def forward_metrics(frames: dict, s: dict, since: str, interval: str) -> dict | 
         "upleg": float(np.median([x["upleg"] for x in per.values()])),
         "capture": float(np.median([x["capture"] for x in per.values()])),
         "holding": [m for m, x in per.items() if x["holding"]],
+        "episodes": count_episodes(np.concatenate(held_times), pd.Timedelta(hours=24)),
     }
+
+
+def count_episodes(times, gap: pd.Timedelta) -> int:
+    """보유 기간을 '독립된 기회' 단위로 센다. 모든 코인을 합쳐 보유가 gap 이상 끊기면 다른 기회.
+    한 번의 급락·반등에 여러 번 들락날락한 것은 한 번으로 친다."""
+    if len(times) == 0:
+        return 0
+    ts = np.sort(pd.to_datetime(np.unique(times)))
+    return int(1 + np.sum(np.diff(ts) > gap))
 
 
 # ------------------------------------------------------------------ 점수 / 자리 관리
@@ -122,7 +134,8 @@ def graduation(h: dict, cfg: dict) -> dict:
          f"+{f.get('upleg', 0) * 100:.0f}% 중 {f.get('capture', 0) * 100:.0f}%",
          f"+{g['min_upleg'] * 100:.0f}%↑ 상승의 {g['min_capture'] * 100:.0f}%↑"),
         ("실제 수익", f.get("total", -1) > 0, f"{f.get('total', 0) * 100:+.1f}%", "0% 초과"),
-        ("실제 거래", f.get("trades", 0) >= g["min_trades"], f"{f.get('trades', 0)}회", f"{g['min_trades']}회↑"),
+        ("실제 거래", f.get("trades", 0) >= g["min_trades"] and f.get("episodes", 0) >= g["min_episodes"],
+         f"{f.get('trades', 0)}회 / 기회 {f.get('episodes', 0)}번", f"{g['min_trades']}회↑, 기회 {g['min_episodes']}번↑"),
         ("보유 대비", f.get("excess", -1) > g["min_excess"], f"{f.get('excess', 0) * 100:+.1f}%p", "+0%p 초과"),
         ("최대 낙폭", f.get("worst_mdd", -1) >= g["max_mdd"], f"{abs(f.get('worst_mdd', 0)) * -100:.0f}%".replace("-0%", "0%"), f"{g['max_mdd'] * 100:.0f}% 이내"),
         ("튼튼함 심사", bool((h.get("robustness") or {}).get("passed")),
